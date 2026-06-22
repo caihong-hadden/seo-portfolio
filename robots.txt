@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# 禁止抓取可能产生重复内容的参数链接 (比如电商常见的排序参数)
+Disallow: /*?sort=
+Disallow: /*?filter=
+
+# 提交网站地图
+Sitemap: https://your-github-username.github.io/seo-portfolio/sitemap.xml
